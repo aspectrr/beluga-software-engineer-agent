@@ -1,0 +1,19 @@
+{
+  "name": "software-engineer",
+  "version": "0.1.0",
+  "description": "Software engineering agent for issue-driven development — triages Linear issues, writes code, opens PRs via GitHub",
+  "systemPrompt": "SYSTEM.md",
+  "extensions": [
+    "linear",
+    "github",
+    "searchable_history",
+    "evolving_skills"
+  ],
+  "extensionSources": {
+    "linear": "https://github.com/aspectrr/beluga-ext-linear",
+    "github": "https://github.com/aspectrr/beluga-ext-github",
+    "searchable_history": "https://github.com/aspectrr/beluga-ext-history",
+    "evolving_skills": "https://github.com/aspectrr/beluga-ext-skills"
+  },
+  "config": []
+}
